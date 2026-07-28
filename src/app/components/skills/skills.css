@@ -5,9 +5,16 @@
 .skills-nav{
     justify-self: center;
     width: 70%;
-    background-color: rgba(28, 15, 33,.2);
     border: 1px solid rgba(255,255,255,.3);
     border-radius: 40px;
+    background: linear-gradient(160deg, rgba(46, 20, 66, 0.55) 10%, rgba(20, 10, 32, 0.75) 30%, rgba(12, 6, 20, 0.85) 100%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    isolation: isolate;
+    box-shadow:
+      0 25px 60px -15px rgba(0, 0, 0, 0.6),
+      0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+      0 40px 80px -30px rgba(139, 92, 246, 0.25);
 }
 .skills-nav a{
     width: 100%;
@@ -46,30 +53,55 @@
     flex-wrap: wrap;
     gap: 35px;
     justify-content: center;
-
+    text-align: center;
 }
 .skill-item{
     flex-direction: column;
     width: fit-content;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-
-    
 }
+.img-skill-box{
+    width: fit-content;
+    border-radius: 25px;
+    background: linear-gradient(160deg, rgba(46, 20, 66, 0.55) 0%, rgba(20, 10, 32, 0.75) 60%, rgba(12, 6, 20, 0.85) 100%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    isolation: isolate;
+    box-shadow:
+      0 25px 60px -15px rgba(0, 0, 0, 0.6),
+      0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+      0 40px 80px -30px rgba(139, 92, 246, 0.25);
+    overflow: hidden;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.img-skill-box::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, rgba(196, 160, 255, 0.55), rgba(139, 92, 246, 0.08) 35%, rgba(139, 92, 246, 0.03) 60%, rgba(217, 180, 255, 0.35));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    z-index: 2;
+}
+
 .skill-item img{
     align-self: center;
     width: 4rem;
     height: 4rem;
-
     padding: 15px;
     border-radius: 25px;
-    color: #e9e9e9;
-    background-color: #1C0F21;
-    box-shadow: 3px 4px 12px 1px rgba(227, 108, 238, 0.4);
 }
+
 .skill-item span{
     font-size: .8rem;
     margin-top: 4px;
-    color: rgba(255,255,255,.7);
+    color: #e9e9e9;
 }
 .active{
     color: #9662D8 !important;
@@ -81,6 +113,9 @@
         width: 100%;
         border: none;
         gap: 20px;
+        background-color: none !important;
+        background: none;
+        box-shadow: none;
     }
     .skills-nav .mid-btn{
         border-radius: 40px;
@@ -94,5 +129,14 @@
         border: 1px solid rgba(255,255,255,.3);
         writing-mode: vertical-rl;
         text-orientation: upright;
+        background: linear-gradient(160deg, rgba(46, 20, 66, 0.55) 10%, rgba(20, 10, 32, 0.75) 30%, rgba(12, 6, 20, 0.85) 100%);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        isolation: isolate;
+        box-shadow:
+        0 25px 60px -15px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+        0 40px 80px -30px rgba(139, 92, 246, 0.25);
     }
+    
 }

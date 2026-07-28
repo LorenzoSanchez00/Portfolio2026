@@ -13,8 +13,10 @@
     <div class="skills-container mb-5">
         <div class="skills-ico d-flex">
             @for (s of getSkills(); track s.name) {
-                <div class="skill-item d-flex">
-                    <img [src]="s.icon" [alt]="s.name">
+                <div class="skill-item d-flex text-center">
+                    <div class="img-skill-box text-center">
+                        <img class="img-skills-ico" [src]="s.icon" [alt]="s.name">
+                    </div>
                     <span>{{ s.name }}</span>
                 </div>
             }

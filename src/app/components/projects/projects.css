@@ -38,11 +38,11 @@
 }
 .tecnologias-box span{
     padding: 6px 28px;
-    background-color: #1C0F21;
     text-decoration: none;
-    color: #e9e9e9;
+    color: #a898c4;
     border-radius: 25px;
-    outline: 1px solid rgba(255,255,255,.3);
+    background-color: #1C0F21;background: rgba(139, 92, 246, 0.08);
+    border: 1px solid rgba(139, 92, 246, 0.18);
 }
 .project-info-box h4{
     color: #97e;
